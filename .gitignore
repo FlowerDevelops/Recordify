@@ -1,0 +1,32 @@
+# Gradle
+.gradle/
+build/
+out/
+classes/
+
+# Fabric / Minecraft dev runs
+run/
+
+# IDEs
+.idea/
+*.iml
+*.ipr
+*.iws
+.settings/
+.vscode/
+bin/
+.classpath
+.project
+
+# macOS
+*.DS_Store
+
+# Logs and crash dumps
+hs_err_*.log
+replay_*.log
+*.hprof
+*.jfr
+
+# Recorded sessions contain personal play data; never commit them.
+sessions/
+*.jsonl

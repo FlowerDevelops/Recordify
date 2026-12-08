@@ -1,0 +1,27 @@
+{
+	"schemaVersion": 1,
+	"id": "recordify",
+	"version": "${version}",
+	"name": "Recordify",
+	"description": "Client-side recorder for legitimate sword PvP input. Writes one JSON object per client tick so the practice bot's randomness can be tuned from real play. It never sends packets or changes gameplay.",
+	"authors": [
+		"flowerdev"
+	],
+	"license": "CC0-1.0",
+	"icon": "assets/recordify/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"nl.flowerdev.recordify.RecordifyMod"
+		]
+	},
+	"mixins": [
+		"recordify.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": ">=0.169.0"
+	}
+}
